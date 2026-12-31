@@ -43,7 +43,6 @@ Sequential `await` is required: each iteration depends on the prior result (back
 - `src/store/downloadHistoryStore.js` — keyset pagination
 - `backend/src/automation/helpers/DatabaseRetryHelper.js` — transient DB retries
 - `backend/src/database/MigrationRunner.js` — ordered migration apply
-- `src/app/api/lib/ffprobe-bootstrap.js` — sequential directory probe with early return
 
 ## `react-doctor/no-dynamic-import-path`
 

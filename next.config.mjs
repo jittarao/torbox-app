@@ -10,7 +10,6 @@ const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 /** Runtime paths that must not trigger dev recompiles / CSS HMR (Turbopack + webpack). */
 const DEV_WATCH_IGNORED = [
   '**/.audiobook-cache/**',
-  '**/.ffprobe/**',
   '**/backend/data/**',
   '**/data/**',
   '**/logs/**',

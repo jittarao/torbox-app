@@ -42,7 +42,7 @@ A modern, power-user focused alternative to the default TorBox UI. Built with Ne
 
 ### Audiobook & Media
 
-- **Chapter Extraction**: For audiobooks and long audio files, the app can extract chapter metadata using **ffprobe** (from FFmpeg). This enables chapter lists and navigation in the built-in audio player. ffprobe is optional; see [Deployment: ffprobe setup](DEPLOYMENT.md#ffprobe-setup-audiobook-chapters) for configuration.
+- **Chapter Extraction**: For audiobooks and long audio files, the app can read chapter metadata with [music-metadata](https://github.com/Borewit/music-metadata), requesting only the parts of the file it needs. This enables chapter lists and navigation in the built-in audio player.
 
 ### User Experience
 
@@ -122,7 +122,6 @@ The browser Zustand store merges full snapshots with structural sharing (`src/ut
 - **Docker Deployment**: Docker and Docker Compose
 - **Local Development**: Node.js 18.0 or later (or Bun)
 - **Valid TorBox API key** (get yours from [torbox.app/settings](https://torbox.app/settings))
-- **ffprobe (optional)**: Required only for audiobook chapter extraction. The app can auto-download a compatible binary on first use, or you can set `FFPROBE_PATH` to your own ffprobe. See [DEPLOYMENT.md – ffprobe setup](DEPLOYMENT.md#ffprobe-setup-audiobook-chapters).
 
 ## Tech Stack
 
